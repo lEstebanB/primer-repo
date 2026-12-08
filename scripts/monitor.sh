@@ -2,7 +2,7 @@
 
 FECHA=$(date "+%Y-%m-%d %H:%M:%S")
 USUARIO=$(whoami)
-ARCHIVO_LOG="estado_sistema.log"
+ARCHIVO_LOG="/home/borz/estudios_cloud/primer-repo/scripts/estado_sistema.log"
 
 echo "=== Reporte del sistema: $FECHA ===" >> $ARCHIVO_LOG
 echo "Ejecutado por: $USUARIO" >> $ARCHIVO_LOG
